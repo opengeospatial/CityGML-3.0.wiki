@@ -18,3 +18,12 @@ The WP Leader is responsible for
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
 * Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Observer**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Reviewer**
+
+
+## Public Resources
+
+[Sample public resource for WP 10](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2010%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 10](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2010%20Resources/Sample.txt)
