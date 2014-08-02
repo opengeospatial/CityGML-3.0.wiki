@@ -14,7 +14,7 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 03 - Level-of-detail (LOD) Concept](WP 03 Home)
 
-[Work Package 04 - CityGML 3.0 Document Editor](WP 04 Conceptual Model Editor)
+[Work Package 04 - GML and other Encodings Dependent of Conceptual Model](WP 04 Home)
 
 [Work Package 05 - CityGML 3.0 UML and Conceptual Model Editor](WP 05 Conceptual Model Editor)
 
