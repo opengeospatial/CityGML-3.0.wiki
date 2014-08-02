@@ -16,23 +16,23 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 04 - GML and other Encodings Dependent of Conceptual Model](WP 04 Home)
 
-[Work Package 05 - CityGML 3.0 UML and Conceptual Model Editor](WP 05 Conceptual Model Editor)
+[Work Package 05 - Managing Version Changes in GML and other Standards](WP 05 Home)
 
-[Work Package 06 - CityGML 3.0 UML and Conceptual Model Editor](WP 06 Conceptual Model Editor)
+[Work Package 06 - Time Dependent and Alternative Versions](WP 06 Home)
 
-[Work Package 07 - CityGML 3.0 UML and Conceptual Model Editor](WP 07 Conceptual Model Editor)
+[Work Package 07 - CityGML 3.0 UML and Conceptual Model Editor](WP 07 Home)
 
-[Work Package 08 - CityGML 3.0 UML and Conceptual Model Editor](WP 08 Conceptual Model Editor)
+[Work Package 08 - CityGML 3.0 UML and Conceptual Model Editor](WP 08 Home)
 
-[Work Package 09 - CityGML 3.0 UML and Conceptual Model Editor](WP 09 Conceptual Model Editor)
+[Work Package 09 - CityGML 3.0 UML and Conceptual Model Editor](WP 09 Home)
 
-[Work Package 10 - CityGML 3.0 UML and Conceptual Model Editor](WP 10 Conceptual Model Editor)
+[Work Package 10 - CityGML 3.0 UML and Conceptual Model Editor](WP 10 Home)
 
-[Work Package 11 - CityGML 3.0 UML and Conceptual Model Editor](WP 11 Conceptual Model Editor)
+[Work Package 11 - CityGML 3.0 UML and Conceptual Model Editor](WP 11 Home)
 
-[Work Package 12 - CityGML 3.0 UML and Conceptual Model Editor](WP 12 Conceptual Model Editor)
+[Work Package 12 - CityGML 3.0 UML and Conceptual Model Editor](WP 12 Home)
 
-[Work Package 13 - CityGML 3.0 UML and Conceptual Model Editor](WP 13 Conceptual Model Editor)
+[Work Package 13 - CityGML 3.0 UML and Conceptual Model Editor](WP 13 Home)
 
-[Work Package 14 - CityGML 3.0 UML and Conceptual Model Editor](WP 14 Conceptual Model Editor)
+[Work Package 14 - CityGML 3.0 UML and Conceptual Model Editor](WP 14 Home)
 
