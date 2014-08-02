@@ -30,7 +30,7 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 11 - IFC Harmonisation and Volumetric Construction](WP 11 Home)
 
-[Work Package 12 - CityGML 3.0 UML and Conceptual Model Editor](WP 12 Home)
+[Work Package 12 - Metadata Complex Attributes INSPIRE Harmonisation](WP 12 Home)
 
 [Work Package 13 - CityGML 3.0 UML and Conceptual Model Editor](WP 13 Home)
 
