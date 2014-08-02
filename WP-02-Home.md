@@ -18,3 +18,11 @@ Additionally this work package includes any requirement or initiative to structu
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Co-Editor**
 * Firstname Lastname | email(at)somedomain.tld | Organisation Three with role: **Reviewer** [use (at) rather than @ to make it harder for web crawlers to harvest your email address]  
 
+
+## Public Resources
+
+[Sample public resource for WP 02](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2002%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 02](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2002%20Resources/Sample.txt)
