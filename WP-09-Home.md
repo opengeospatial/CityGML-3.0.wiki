@@ -19,3 +19,12 @@ It is expected that the existing Change Request and proposal would be the basis 
 * Debbie Wilson | debbie.wilson@ordnancesurvey.co.uk | OSGB with role: **Contributor**  
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
 * Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
+
+
+## Public Resources
+
+[Sample public resource for WP 09](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 09](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2009%20Resources/Sample.txt)
