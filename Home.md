@@ -34,5 +34,5 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 13 - Storeys and Other New Semantic Constructs](WP 13 Home)
 
-[Work Package 14 - CityGML 3.0 UML and Conceptual Model Editor](WP 14 Home)
+[Work Package 14 - Parameterised Constructs and Construction](WP 14 Home)
 
