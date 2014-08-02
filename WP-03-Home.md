@@ -22,3 +22,7 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
 * Ben Drinkwater | b.drinkwater(at)helyx.co.uk | Helyx SIS with role: **Contributor**
 * Ki-Joune Li | lik(at)pnu.edu | Pusan National Univ. with role: **Contributor**
+
+## Private Resources:
+
+[Sample resource file]{https://githup.com/opengeospatial/CityGML-3.0-WP-Private/WP+03+Resources/Sample.txt)
