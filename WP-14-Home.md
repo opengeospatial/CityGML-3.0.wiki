@@ -16,3 +16,12 @@ The WP Leader is responsible for
 * Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Observer**
 * Jan Klimke | jan.klimke(at)hpi.uni-potsdam.de | University of Potsdam/SIG3D with role: **Observer**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Observer**
+
+
+## Public Resources
+
+[Sample public resource for WP 14](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2014%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 14](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2014%20Resources/Sample.txt)
