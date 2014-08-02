@@ -23,6 +23,11 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 * Ben Drinkwater | b.drinkwater(at)helyx.co.uk | Helyx SIS with role: **Contributor**
 * Ki-Joune Li | lik(at)pnu.edu | Pusan National Univ. with role: **Contributor**
 
-## Private Resources:
 
-[Sample resource file](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2003%20Resources/Sample.txt)
+## Public Resources
+
+[Sample public resource for WP 03](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 03](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2003%20Resources/Sample.txt)
