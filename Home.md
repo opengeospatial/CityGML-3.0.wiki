@@ -1,5 +1,7 @@
 Welcome to the CityGML-3.0 public wiki! 
 
+[Private Wiki](https://github.com/opengeospatial/CityGML-3.0-WP-Private/wiki/Home.md)
+
 [Overview](CityGML3.0 Overview)
 
 [Project Structure](CityGML3.0 Project Structure)
