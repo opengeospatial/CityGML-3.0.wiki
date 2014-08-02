@@ -8,9 +8,9 @@ Welcome to the CityGML-3.0 public wiki!
 
 CityGML 3.0 development is organized by work packages as follows:
 
-[Work Package 01 - UML and Conceptual Model Editor](WP 01 Conceptual Model Editor)
+[Work Package 01 - UML and Conceptual Model Editor](WP 01 Home)
 
-[Work Package 02 - Document Editor](WP 02 Document Editor)
+[Work Package 02 - Document Editor](WP 02 Home)
 
 [Work Package 03 - CityGML 3.0 UML and Conceptual Model Editor](WP 03 Conceptual Model Editor)
 
