@@ -19,3 +19,13 @@ The WP Leader is responsible for
 
 [use (at) rather than @ to make it harder for web crawlers to harvest your email address]  
 
+
+## Public Resources
+
+[Sample public resource for WP 07](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2007%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 07](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2007%20Resources/Sample.txt)
+
+
