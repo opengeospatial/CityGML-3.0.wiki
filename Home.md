@@ -1,6 +1,12 @@
-Welcome to the CityGML-3.0 public wiki! The content is organized by work packages.
+Welcome to the CityGML-3.0 public wiki! 
 
-[Work Package 01 - CityGML 3.0 UML and Conceptual Model Editor](WP 01 Conceptual Model Editor)
+[Overview](CityGML3.0 Overview)
+
+[Project Structure](CityGML3.0 Project Structure)
+
+[Timeline](CityGML3.0 Timeline)
+
+CityGML 3.0 development is organized by work packages.[Work Package 01 - CityGML 3.0 UML and Conceptual Model Editor](WP 01 Conceptual Model Editor)
 
 [Work Package 02 - CityGML 3.0 UML and Conceptual Model Editor](WP 01 Conceptual Model Editor)
 
