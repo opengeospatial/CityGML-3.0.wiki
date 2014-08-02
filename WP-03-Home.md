@@ -25,4 +25,4 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 
 ## Private Resources:
 
-[Sample resource file](https://github.com/opengeospatial/CityGML-3.0-WP-Private/WP+03+Resources/Sample.txt)
+[Sample resource file](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2003%20Resources/Sample.txt)
