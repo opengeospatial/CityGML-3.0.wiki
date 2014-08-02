@@ -27,4 +27,4 @@ The Editor is responsible for
 
 ## Private Resources
 
-[Sample public resource for WP 01](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2001%20Resources/Sample.txt)
+[Sample private resource for WP 01](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2001%20Resources/Sample.txt)
