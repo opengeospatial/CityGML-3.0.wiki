@@ -20,9 +20,9 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 06 - Time Dependent and Alternative Versions](WP 06 Home)
 
-[Work Package 07 - CityGML 3.0 UML and Conceptual Model Editor](WP 07 Home)
+[Work Package 07 - Material Properties](WP 07 Home)
 
-[Work Package 08 - CityGML 3.0 UML and Conceptual Model Editor](WP 08 Home)
+[Work Package 08 - Land Administration](WP 08 Home)
 
 [Work Package 09 - CityGML 3.0 UML and Conceptual Model Editor](WP 09 Home)
 
