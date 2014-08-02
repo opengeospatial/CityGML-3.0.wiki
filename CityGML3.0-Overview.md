@@ -8,3 +8,5 @@ This is the CityGML 3.0 public repository. Overall information on the joint Open
 It is likely but not certain that there will be several releases of in-progress work products before the final phase where the standard will enter the final OGC approval and publication process. With the approval of the OGC CityGML SWG, some of these intermediate results will be published via this repository.
 
 The titles of the work packages and the contact information for some of the participants are available via the wiki for this repository. Files released for public comment are available in the repository. Comments should be made via Git issue tracking.
+
+[Wiki and Repository Structure](CityGML3.0 Wiki and Repository Structure)
