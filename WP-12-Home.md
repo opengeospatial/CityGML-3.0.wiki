@@ -18,5 +18,15 @@ The WP Leader is responsible for
 * Roy Rathbun | roy.a.rathbun.civ(at)mail.mil | National Geospatial-Intelligence Agency with role: **Reviewer**
 * Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Observer**
 * Linda van den Brink | l.vandenbrink(at)geonovum.nl | Geonovum with role: **Reviewer**
-* Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor** 
+* Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
+
+
+## Public Resources
+
+[Sample public resource for WP 12](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2012%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 12](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2012%20Resources/Sample.txt)
+ 
 
