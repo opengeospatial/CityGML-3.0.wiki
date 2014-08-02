@@ -26,7 +26,7 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 09 - Non-Building Building-like Structures](WP 09 Home)
 
-[Work Package 10 - CityGML 3.0 UML and Conceptual Model Editor](WP 10 Home)
+[Work Package 10 - Utility Networks](WP 10 Home)
 
 [Work Package 11 - CityGML 3.0 UML and Conceptual Model Editor](WP 11 Home)
 
