@@ -22,3 +22,13 @@ This has been considered by other OGC SWGs. The idea is to treat use of GML as p
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
 * Thomas H. Kolbe | thomas.kolbe(at)tum.de | TUM / SIG 3D with role: **Contributor**
 * Firstname Lastname | email(at)somedomain.tld | Organisation Three with role: **Reviewer** [use (at) rather than @ to make it harder for web crawlers to harvest your email address]  
+
+
+## Public Resources
+
+[Sample public resource for WP 04](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2004%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 04](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2004%20Resources/Sample.txt)
+
