@@ -1,7 +1,5 @@
 This is the CityGML 3.0 public repository. Overall information on the joint Open Geospatial Consortium (OGC)-SIG 3D project can be found here as well as products of the CityGML 3.0 development approved for public release by the CityGML SWG under the policies and procedures of the OGC. The project is split into four phases:
 
-[WP01 Summary](sub/WP01+Summary)
-
 1. Planning and work package definition - until 31.01.2014
 2. Conceptual model development by work package teams operating in parallel - 01.02.2014 to approx 03.2015
 3. Final documentation and GML encoding - approx 03.2015 ro approx 09.2015
