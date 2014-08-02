@@ -20,3 +20,5 @@ The Editor is responsible for
 * Linda van den Brink | l.vandenbrink(at)geonovum.nl with role **Contributor**
 * Joachim Benner | joachim.benner(at)kit.edu | KIT/SIG 3D with role **Observer**
 * Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role **Observer**
+
+[Sample public resource for WP 01](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2001%20Resources/Sample.txt)
