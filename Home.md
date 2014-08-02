@@ -28,7 +28,7 @@ CityGML 3.0 development is organized by work packages as follows:
 
 [Work Package 10 - Utility Networks](WP 10 Home)
 
-[Work Package 11 - CityGML 3.0 UML and Conceptual Model Editor](WP 11 Home)
+[Work Package 11 - IFC Harmonisation and Volumetric Construction](WP 11 Home)
 
 [Work Package 12 - CityGML 3.0 UML and Conceptual Model Editor](WP 12 Home)
 
