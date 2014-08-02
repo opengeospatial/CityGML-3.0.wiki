@@ -19,3 +19,11 @@ Additionally may be tied to LoD concept. This work package should be should be c
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Cotributor**
 * Ki-Joune Li | lik(at)pnu.edu | Pusan National Univ. with role: **Contributor**
 
+
+## Public Resources
+
+[Sample public resource for WP 13](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2013%20Resources/Sample.txt)
+
+## Private Resources
+
+[Sample private resource for WP 13](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2013%20Resources/Sample.txt)
