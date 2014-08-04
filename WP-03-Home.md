@@ -28,7 +28,7 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 
 [Sample public resource for WP 03](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Sample.txt)
 
-[1st Meeting (July 9th, 2014)](https://github.com/opengeospatial/CityGML-3.0/wiki/WP03_1st_Meeting)
+[1st Meeting (July 9th, 2014)](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/1stMeeting.txt)
 
 
 ## Private Resources
