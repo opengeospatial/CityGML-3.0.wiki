@@ -11,4 +11,8 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Proposal Biljecki](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/Filip-PhD_2014-07-28.pdf)
     * [Proposal Benner/Häfele/Löwner/Gröger](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/CityGML_LoDConcept_SIG3D.pdf)
 
-* 3rd Meeting 
+* 3rd Meeting, 29th of August, 2 pm (Web Conference, preparation)
+    * [Use Cases TU Delft](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/2014-07-28-Delft-UseCases.pdf)
+    * [Use Cases TU Munich](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/UseCases_CityGML3_WP3.pptx)
+    [Use Cases HTF Stuttgart](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/lod-requirements-simstadt.docx)
+
