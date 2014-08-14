@@ -26,5 +26,5 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 
 ## Public Resources
 
-[Meetings]([Meetings](WP 03 Meetings))
+* [Meetings]([Meetings](WP 03 Meetings))
 
