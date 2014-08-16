@@ -11,7 +11,7 @@ Crucial questions for WP 03:
 1. What is the difference between an LoD and metadata? There are two differences: a) an LoD label corresponds to a set of meta data values and provides a concise, short term for this set. b) an LoD concept allows for multiple representation of a feature simultaneously. Metadata cannot accommodate for this. Of course, metadata completes an LoD and provides additional information. 
 
 1. Which aspects shall be considered in the LoD concept? The following list is a first proposal: 
-    a) geometrical complexity (e.g., no. of polygons)
+    1. geometrical complexity (e.g., no. of polygons)
 b.	geometrical detail level
 c.	geometrical resolution
 d.	geometrical accuracy (deviation from real world)
