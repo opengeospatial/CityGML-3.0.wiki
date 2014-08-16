@@ -8,9 +8,9 @@ Crucial questions for WP 03:
 
 1. Shall the LoD concept be defined for the building module first (a) and then adapted for other models, or b) shall a LoD concept be defined from the beginning for all feature types? We decided in WP 3 to define first the LoD concept for the building model, and then discuss the adaption for other modules. From my point of view, this approach is more general and does not exclude options from the very beginning. If a general concept for all modules is developed first, the role of semantics is not significant. 
 
-What is the difference between an LoD and metadata? There are two differences: a) an LoD label corresponds to a set of meta data values and provides a concise, short term for this set. b) an LoD concept allows for multiple representation of a feature simultaneously. Metadata cannot accommodate for this. Of course, metadata completes an LoD and provides additional information. 
+1. What is the difference between an LoD and metadata? There are two differences: a) an LoD label corresponds to a set of meta data values and provides a concise, short term for this set. b) an LoD concept allows for multiple representation of a feature simultaneously. Metadata cannot accommodate for this. Of course, metadata completes an LoD and provides additional information. 
 
-Which aspects shall be considered in the LoD concept? The following list is a first proposal: 
+1. Which aspects shall be considered in the LoD concept? The following list is a first proposal: 
 a.	geometrical complexity (e.g., no. of polygons)
 b.	geometrical detail level
 c.	geometrical resolution
