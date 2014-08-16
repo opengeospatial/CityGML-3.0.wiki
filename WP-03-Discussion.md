@@ -12,10 +12,10 @@ Crucial questions for WP 03:
 
 1. Which aspects shall be considered in the LoD concept? The following list is a first proposal: 
     1. geometrical complexity (e.g., no. of polygons)
-b.	geometrical detail level
-c.	geometrical resolution
-d.	geometrical accuracy (deviation from real world)
-e.	semantical richness (feature types)
-f.	attributes
-g.	appearance
-h.	topology
+    1. geometrical detail level
+    1. geometrical resolution
+    1. geometrical accuracy (deviation from real world)
+    1. semantical richness (feature types)
+    1. attributes
+    1. appearance
+    1. topology
