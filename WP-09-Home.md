@@ -14,7 +14,6 @@ It is expected that the existing Change Request and proposal would be the basis 
 * Firstname Lastname | email@anotherdomain.tld | IGN with role: **Contributor**  
 * Gerhard Gröger | groeger(at)igg.uni-bonn.de | IGG/SIG 3D with role **Reviewer** 
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Reviewer** 
-* Firstname Lastname | email@domain.tld | IGN with role: **Contributor**  
 * Joachim Benner | joachim.benner(at)kit.edu | KIT / SIG 3D with role: **Contributor**  
 * Debbie Wilson | debbie.wilson@ordnancesurvey.co.uk | OSGB with role: **Contributor**  
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
@@ -23,10 +22,3 @@ It is expected that the existing Change Request and proposal would be the basis 
 ## Meetings
 [2 day workshop 15-16 october](workshop15-16oct)
 
-## Public Resources
-
-[Sample public resource for WP 09](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Sample.txt)
-
-## Private Resources
-
-[Sample private resource for WP 09](https://github.com/opengeospatial/CityGML-3.0-WP-Private/blob/master/WP%2009%20Resources/Sample.txt)
