@@ -20,6 +20,8 @@ It is expected that the existing Change Request and proposal would be the basis 
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
 * Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
 
+## Meetings
+[2 day workshop 15-16 october](workshop15-16oct)
 
 ## Public Resources
 
