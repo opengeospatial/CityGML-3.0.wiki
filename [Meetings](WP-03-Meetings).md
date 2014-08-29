@@ -8,7 +8,7 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Proposal Nagel](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/1st/WP03_2014_07_09_Nagel_Proposal_for_a_Revision-of-the-LOD-Concept.pdf)
 
 * 2nd Meeting, 28th of July, 2014 (Web Conference)
-    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/Groeger_WP09_2014_08_29.ppt)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/Groeger_WP09_2014_07_28.ppt)
     * [Proposal Biljecki](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/Filip-PhD_2014-07-28.pdf)
     * [Proposal Benner/Häfele/Löwner/Gröger](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/2nd/CityGML_LoDConcept_SIG3D.pdf)
 
