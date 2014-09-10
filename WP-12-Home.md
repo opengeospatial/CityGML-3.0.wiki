@@ -10,8 +10,8 @@ The WP Leader is responsible for
 ## Participants: 
 
 * Gerhard Gröger | groeger(at)igg.uni-bonn.de | IGG/SIG 3D with role: **Leader**  
-* Joachim Benner | Joachim.benner(at)kit.edu| KIT / SIG 3D with role: **Contributor**  
-* Filip Biljecki | f.biljecki(at)tudelft.nl| TU Delft with role: **Contributor**  
+* Joachim Benner | Joachim.benner(at)kit.edu | KIT / SIG 3D with role: **Contributor**  
+* Filip Biljecki | f.biljecki(at)tudelft.nl | TU Delft with role: **Contributor**  
 * Tatjana Kutzner | kutzner(at)tum.de | TUM / SIG 3D with role: **Contributor**  
 * Claus Nagel | cnagel(at)virtualcitySYSTEMS.de | virtualcitySYSTEMS / SIG 3D with role: Contributor
 * Ulrich Gruber| Ulrich.Gruber(at)Kreis-Recklinghausen.de| Kreis Recklinghausen / SIG 3D with role: **Contributor** 
