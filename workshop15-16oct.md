@@ -1,6 +1,6 @@
 # Workshop CityGML WP9 – Other constructions
 * Start: 15 October, 10:30 AM
-* End: 16 October, +/- 15:00 PM
+* End: 16 October, +/- 16:30 PM
 * Location: Bonn
 
 The address is Meckenheimer Allee 172, D-53115 Bonn, 2nd floor, room no. 2.016.  There is a LCD projector and WiFi access.  
