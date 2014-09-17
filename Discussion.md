@@ -1,4 +1,4 @@
-First discussion on this WP toke place via email between leader of this WP and chair of the GML SWG (Clemens Portele).
+First discussion on this WP took place via email between leader of this WP and chair of the GML SWG (Clemens Portele).
 
 There are two work items that have a place in this work package, the first of which has the highest priority : 
 1. Address & solve CR #232, ‘gml:id attribute on LinearRing’ which is preventing CityGML to use GML 3.2 or higher instead of GML 3.1.1. https://portal.opengeospatial.org/files/?artifact_id=50396
