@@ -17,5 +17,5 @@ The WP Leader is responsible for
 
 
 ## Progress
-[WP 05 discussion [WP05Discussion]]
+[[WP05Discussion]]
 
