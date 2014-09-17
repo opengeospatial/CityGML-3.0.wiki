@@ -25,5 +25,5 @@ Filter Encoding decoupled from specific GML versions by using <any> instead of G
 Finding ways to decouple CityGML from GML versions seems difficult and of low priority (since new non-compatible versions are not expected) 
 
 Therefore:
-- Focus on fixing the LinearRing bug and 
-- Base CityGML 3.0 on new GML 3.2.x corrigendum release.
+# Focus on fixing the LinearRing bug and 
+# Base CityGML 3.0 on new GML 3.2.x corrigendum release.
