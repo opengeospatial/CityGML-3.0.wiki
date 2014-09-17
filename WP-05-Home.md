@@ -17,5 +17,5 @@ The WP Leader is responsible for
 
 
 ## Progress
-((Email discussion))
+[[Email discussion]]
 
