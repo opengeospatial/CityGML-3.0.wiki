@@ -5,11 +5,11 @@ There are two work items that have a place in this work package, the first of wh
 # Find and describe a way to “allow CityGML 3.0 to update to future versions of GML after version 3.0 is released without breaking backwards compatibility” as per the description of this WP. 
 
 == The LinearRing CR ==
-This one I definitely want to solve (i.e. deliverable: a new/bugfix release of GML), which means we have to get the GML SWG into action. Any thoughts on that? The CR in question has already been discussed in 2012 at the Seoul meeting (see https://portal.opengeospatial.org/wiki/GML3x3swg/Meeting20121011) and before that on the GML-SWG mailing list (December 2011). 
+This is a CR, submitted by Linda van den Brink on behalf of the CityGML SWG, regarding GML 3.2.1 and must be addressed by the GML SWG. The CR in question has already been discussed in 2012 at the Seoul meeting (see https://portal.opengeospatial.org/wiki/GML3x3swg/Meeting20121011) and before that on the GML-SWG mailing list (December 2011). 
  
 After the Seoul meeting things did not progress any further. The next steps would be to write up the issue & arguments, discuss this with the GML SWG (via email/telecon) and have an e-vote. 
 
-A GML SWG meeting was held in Calgary (Tuesday) to address this CR and other CRs. Results of the meeting are not yet known. The intention is to create a corrigendum for GML 3.2.1.
+A GML SWG meeting was held in Calgary to address this CR and other CRs. Results of the meeting are not yet known. The intention is to create a corrigendum for GML 3.2.1.
 
 == Decoupling CityGML from GML versions ==
 This one is more a nice-to-have. Deliverable is either a description of a solution we agree is feasible, or a description of the arguments why there is no feasible solution. 
