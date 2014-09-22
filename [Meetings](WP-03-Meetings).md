@@ -18,3 +18,4 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Use Cases TU Delft](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/2014-07-28-Delft-UseCases.pdf)
     * [Use Cases TU Munich](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/UseCases_CityGML3_WP3.pptx)
     * [Study of LOD concept regarding 2D LODs/ scale content](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/Survey%20LOD%20Use%20Cases%2C%20Relationship%20to%20other%20Standards%20and%20traditional%20Scales.xlsx)
+    * [Conclusions of Meeting](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/WP09_Conclusions_2014_08_29.ppt)
