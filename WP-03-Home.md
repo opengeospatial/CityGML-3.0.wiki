@@ -11,7 +11,6 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 ## Participants: 
 
 * Gerhard Gröger | groeger(at)igg.uni-bonn.de | IGG/SIG 3D with role **Leader**  
-* Joachim Benner | joachim.benner(at)kit.edu | KIT / SIG 3D with role: **Contributor**
 * Filip Biljecki | f.biljecki(at)tudelft.nl | Technische Universiteit Delft with role: **Contributor** 
 * Thomas H. Kolbe | thomas.kolbe(at)tum.de | TUM / SIG 3D with role: **Reviewer**
 * Claus Nagel | cnagel(at)virtualcitysystems.de | virtualcitySYSTEMS / SIG 3D with role: **Contributor**
