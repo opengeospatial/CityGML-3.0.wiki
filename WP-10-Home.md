@@ -10,7 +10,7 @@ The WP Leader is responsible for
 ## Participants: 
 
 * Thomas Becker | thomas.becker@tu-berlin.de | Technische Universitaet Berlin with role: **Leader**  
-* Firstname Lastname | email@anotherdomain.tld | Geonovum with role: **Contributor**  
+* Linda van den Brink | l.vandenbrink@geonovum.nl | Geonovum with role: **Contributor**  
 * Debbie Wilson | debbie.wilson@ordnancesurvey.co.uk | OSGB with role: **Contributor**  
 * Carsten Roensdorf | carsten.roensdorf@ordnancesurvey.co.uk | OSGB with role: **Contributor**  
 * Firstname Lastname | email@anotherdomain.tld | SIG 3D with role: **Contributor**
