@@ -30,7 +30,7 @@ The WP Leader is responsible for
 
 ## Public Resources
 
-[Meetings](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources)
+[Meetings]([Meetings](WP 06 Meetings))
 
 ## Private Resources
 
