@@ -1,3 +1,14 @@
 * 1st Meeting, 21st of July, 2014 (Web Conference)
     * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/1st/Minutes_CityGML3_WP6_Telco_2014_07.pdf)
-    * [Introduction (Gröger)](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/1st/Agenda_WP06.pdf)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/1st/Agenda_WP06.pdf)
+
+* 2nd Meeting, 8th of September, 2014 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/2nd/Minutes_CityGML3_WP6_Telco_2014_09.pdf)
+    * [Presentation Gilles](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/2nd/2014_09_08_Temporal_CityGML_Gesquiere.pdf)
+    * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/2nd/2014_09_08_AIXM_Kanishk.pdf)
+
+* 3rd Meeting, 2nd of October, 2014 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/Minutes_CityGML3_WP6_Telco_2014_10.pdf)
+    * [Presentation Steve](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/2014_10_02_UseCase_Steve.pdf)
+    * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/2014_10_02_AIXM_Kanishk.pdf)
+    * [Video Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/Luciad%20AIXM5%20Viewer%20Demo.mp4)
