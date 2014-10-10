@@ -30,7 +30,7 @@ The WP Leader is responsible for
 
 ## Public Resources
 
-[Sample public resource for WP 06](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Sample.txt)
+[Sample public resource for WP 06](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources)
 
 ## Private Resources
 
