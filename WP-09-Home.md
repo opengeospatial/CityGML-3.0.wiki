@@ -20,5 +20,4 @@ It is expected that the existing Change Request and proposal would be the basis 
 * Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
 
 ## Meetings
-[2 day workshop 15-16 october](workshop15-16oct)
-
+[WP9 Meetings]([Meetings](WP 09 Meetings))
