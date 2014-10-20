@@ -19,3 +19,10 @@ Crucial questions for WP 03 (provided by Gerd Gröger):
     1. attributes
     1. appearance
     1. topology
+
+7. What are the strengths and weaknesses of the current LOD concept (use cases, examples, related work) and which of the problems are solved by the new / modified LOD concept? 
+
+8. Are the modifications justified? (e.g. a little gain in precision does not justify a huge increase in complexity or a great loss in backwards compatibility)
+
+9. What is the relation between the original and the modified / new LOD concept? There must be a simple upgrade path: fully automatic data migration must be possible, a simple and convincing communication strategy must be provided that data providers and software vendors can adopt when talking to their clients
+
