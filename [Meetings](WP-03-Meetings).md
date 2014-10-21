@@ -25,4 +25,4 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Minutes (draft)](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/4th/2014_09_22_WP03Minutes.pdf)
 
 * 5th Meeting, 21st of October, 2014, 2 p.m. (Web Conference)
-    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/4th/Groeger_WP09_2014_10_21.ppt)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/5th/Groeger_WP09_2014_10_21.ppt)
