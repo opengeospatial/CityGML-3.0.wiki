@@ -20,6 +20,9 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Study of LOD concept regarding 2D LODs/ scale content](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/Survey%20LOD%20Use%20Cases%2C%20Relationship%20to%20other%20Standards%20and%20traditional%20Scales.xlsx)
     * [Conclusions of Meeting](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/3rd/WP09_Conclusions_2014_08_29.ppt)
 
-* 4th Meeting, 22nd of September, 2014, 2 p.m. (Web Conference, preparation)
+* 4th Meeting, 22nd of September, 2014, 2 p.m. (Web Conference)
     * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/4th/Groeger_WP09_2014_09_22.ppt)
     * [Minutes (draft)](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/4th/2014_09_22_WP03Minutes.pdf)
+
+* 5th Meeting, 21st of October, 2014, 2 p.m. (Web Conference)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/4th/Groeger_WP09_2014_10_21.ppt)
