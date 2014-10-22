@@ -15,7 +15,7 @@ The WP Leader is responsible for
 * Claus Nagel | cnagel(at)virtualcitySYSTEMS.de | virtualcitySYSTEMS / SIG 3D with role: Contributor
 * Ulrich Gruber| Ulrich.Gruber(at)Kreis-Recklinghausen.de| Kreis Recklinghausen / SIG 3D with role: **Contributor** 
 * Thomas H. Kolbe | thomas.kolbe(at)tum.de | TUM / SIG 3D with role: **Contributor** 
-* Roy Rathbun | roy.a.rathbun.civ(at)mail.mil | National Geospatial-Intelligence Agency with role: **Reviewer**
+* Roy Rathbun | roy.a.rathbun(at)nga.mil | National Geospatial-Intelligence Agency with role: **Observer**
 * Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Observer**
 * Linda van den Brink | l.vandenbrink(at)geonovum.nl | Geonovum with role: **Reviewer**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
