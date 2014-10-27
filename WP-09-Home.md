@@ -10,8 +10,8 @@ It is expected that the existing Change Request and proposal would be the basis 
 
 ## Participants: 
 
-* Linda van den Brink | email@domain.tld | Geonovum with role: **Leader**  
-* Firstname Lastname | email@anotherdomain.tld | IGN with role: **Contributor**  
+* Linda van den Brink | l.vandenbrink@geonovum.nl | Geonovum with role: **Leader**  
+* Dimitri Sarafinof | Dimitri.Sarafinof@ign.fr | IGN with role: **Contributor**  
 * Gerhard Gröger | groeger(at)igg.uni-bonn.de | IGG/SIG 3D with role **Reviewer** 
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Reviewer** 
 * Joachim Benner | joachim.benner(at)kit.edu | KIT / SIG 3D with role: **Contributor**  
