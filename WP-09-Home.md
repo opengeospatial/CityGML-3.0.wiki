@@ -21,3 +21,6 @@ It is expected that the existing Change Request and proposal would be the basis 
 
 ## Meetings
 [WP9 Meetings]([Meetings](WP 09 Meetings))
+
+## Resources
+https://github.com/opengeospatial/CityGML-3.0/tree/master/WP%2009%20Resources
