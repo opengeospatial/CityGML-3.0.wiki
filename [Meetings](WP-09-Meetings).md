@@ -7,3 +7,5 @@ On this page, materials (minutes, presentations, ...) of the WP 09 meetings are 
   - [Proposal by Dimitri Sarafinof](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Sarafinof.ppt)
   - [Proposal by Joachim Benner](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Benner.pptx)
   - [Proposal by Heinrich Geerling](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Geerling.pptx)
+
+* 2nd meeting, 21 November 2014, 10:00 - 11:00, Telecon.
