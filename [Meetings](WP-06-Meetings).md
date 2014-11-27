@@ -14,3 +14,7 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
     * [Presentation Steve](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/2014_10_02_UseCase_Steve.pdf)
     * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/2014_10_02_AIXM_Kanishk.pdf)
     * [Video Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/3rd/Luciad%20AIXM5%20Viewer%20Demo.mp4)
+
+* 4th Meeting, 6th and 7th of November, 2014 (Face-to-face meeting, TU Munich)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/4th/Minutes_CityGML3_WP6_FaceToFaceMeeting_2014_11.pdf)
+    * [Presentation slides - Versioning concept](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/4th/2014_11_06_CityGML3_WP6_Versioning_Concept_Updated.pdf)
