@@ -30,5 +30,5 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Recording of the meeting](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/5th/WP03Meeting20141021.7z)
 
 * 6th Meeting, 28th of November, 2014, 2 p.m. (Web Conference)
-    * [Presentation by Jee-In Kim](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/6th/IF_LOD_KIM_2014_1021.pdf)   
+    * [Presentation by Jee-In Kim](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/6th/IF_LOD_KIM_2014_1128.pdf)   
     * [Presentation by Filip Biljecki](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/6th/Filip-GeometricLODs.pdf)
