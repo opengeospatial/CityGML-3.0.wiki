@@ -20,11 +20,12 @@ The WP Leader is responsible for
 * Thomas H. Kolbe | thomas.kolbe(at)tum.de | TUM / SIG 3D with role: **Leader**
 * Gilles GESQUIERE | gilles.gesquiere(at)liris.cnrs.fr | LIRIS with role: **Contributor**  
 * Steve Smyth | steve(at)opensiteplan.com | OpenSitePlan with role: **Contributor**  
-* Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Contributor**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
 * Kanishk Chaturvedi | kanishk.chaturvedi(at)tum.de | TUM / SIG 3D with role: **Contributor**
 * Izak Grguric | igrguric(at)galdosinc.com | Galdos with role: **Contributor**
 * Nobuhiro Ishimaru | nobuhiro.ishimaru.yu(at)hitachi.com | HITACHI with role: **Observer**
+* Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
+* Heino Rudolf | hrudolf(at)moss.de | M.O.S.S. with role: **Observer**
 * Firstname Lastname | email(at)somedomain.tld | Organisation Three with role: Reviewer [use (at) rather than @ to make it harder for web crawlers to harvest your email address]  
 
 
