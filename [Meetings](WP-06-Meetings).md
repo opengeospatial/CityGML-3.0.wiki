@@ -18,3 +18,11 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
 * 4th Meeting, 6th and 7th of November, 2014 (Face-to-face meeting, TU Munich)
     * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/4th/Minutes_CityGML3_WP6_FaceToFaceMeeting_2014_11.pdf)
     * [Presentation slides - Versioning concept](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/4th/2014_11_06_CityGML3_WP6_Versioning_Concept_Updated.pdf)
+
+* 5th Meeting, 16th of December, 2014 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/Minutes_CityGML3_WP6_Telco_2014_12.pdf)
+    * [Versioning in IFC](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/2014_12_16_IFC_Gesquiere.pdf)
+    * [Versioning in SVN/Git](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/CityModel_MUC.svg)
+    * [Versioning in AAA/INSPIRE](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/Versioning_AAA_INSPIRE.pdf)
+    * [Versioning in ESRI ArcSDE Geodatabases](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/2014_12_16_Versioning%20in%20ESRI_Kanishk.pdf)
+    * [Versioning in Oracle Workspace Manager](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/2014_12_16_OracleWprkspaceManager_Kanishk.pdf)
