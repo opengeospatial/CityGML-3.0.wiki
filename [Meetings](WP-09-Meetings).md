@@ -14,4 +14,4 @@ On this page, materials (minutes, presentations, ...) of the WP 09 meetings are 
 * 3rd meeting, 17 December 2014, 10:00 - 11:00, Telecon.
   - [Minutes] to be added soon
 
-*4th meeting, 12 January 2015, 10:00 - 11:00, Telecon.
+* 4th meeting, 12 January 2015, 10:00 - 11:00, Telecon.
