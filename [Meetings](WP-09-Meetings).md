@@ -12,6 +12,6 @@ On this page, materials (minutes, presentations, ...) of the WP 09 meetings are 
   - [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/2nd/minutes.txt)
 
 * 3rd meeting, 17 December 2014, 10:00 - 11:00, Telecon.
-  - [Minutes] to be added soon
+  - [Minutes] (https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/3rd/minutes.txt)
 
 * 4th meeting, 12 January 2015, 10:00 - 11:00, Telecon.
