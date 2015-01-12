@@ -43,9 +43,9 @@ Before knowing the answer to these questions, i.e. between now and the Barcelona
 
 **Action **Gerhard, Heinrich, Joachim: to provide English translation of relevant ALKIS feature types. At the next telecon we will discuss this, and compare the ALKIS terms to the draft codelists we have (that were based on IMGeo). 
 
-=== Next telecon
-First option: monday 2 February 10 – 11 AM CET
-Second option: wednesday 4 february 10-11 AM CET. 
+### Next telecon
+- First option: monday 2 February 10 – 11 AM CET
+- Second option: wednesday 4 february 10-11 AM CET. 
 
 **Action **Linda: confirm date with Dimitri.
 
