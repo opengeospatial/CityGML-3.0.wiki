@@ -1,13 +1,13 @@
 Minutes of telecon 21 november 2014
 
 Agenda: 
-1.Welcome & agenda
-2.Preparation for Tokyo meeting
-3.Ongoing work
+* Welcome & agenda
+* Preparation for Tokyo meeting
+* Ongoing work
   * Codelists 
   * Definitions
   * UML model
-4.Plan next telecon
+* Plan next telecon
 
 Present: 
 - Linda
