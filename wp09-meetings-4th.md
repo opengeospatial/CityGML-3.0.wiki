@@ -41,11 +41,11 @@ All these questions have potential impact on the work on the 3.0 version. The co
 
 Before knowing the answer to these questions, i.e. between now and the Barcelona meeting, we can already work on the contents of the OtherConstruction codelists (at least the most detailed level). 
 
-**Action **Gerhard, Heinrich, Joachim: to provide English translation of relevant ALKIS feature types. At the next telecon we will discuss this, and compare the ALKIS terms to the draft codelists we have (that were based on IMGeo). 
+**Action** Gerhard, Heinrich, Joachim: to provide English translation of relevant ALKIS feature types. At the next telecon we will discuss this, and compare the ALKIS terms to the draft codelists we have (that were based on IMGeo). 
 
 ### Next telecon
 - First option: monday 2 February 10 – 11 AM CET
 - Second option: wednesday 4 february 10-11 AM CET. 
 
-**Action **Linda: confirm date with Dimitri.
+**Action** Linda: confirm date with Dimitri.
 
