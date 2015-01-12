@@ -11,9 +11,20 @@ Present:
 - Gerhard
 - Volker
 
-UML model
-Before starting with the discussion on construction parts, the UML model as shown by Dimitri was briefly discussed. There was some question whether there were any changes needed to the model. We confirmed that those present in the telecon agree this is still the current model. Specifically: 
+### UML model
+Before starting with the discussion on construction parts, the UML model as shown by Dimitri was briefly discussed. There was some question whether there were any changes needed to the model. We confirmed that those present in the telecon agree this is still the current model. Specifically raised were these points: 
+- Is it okay that CityFurniture is positioned in the OtherConstructions module? No objections from those present.
+- (Gerhard:) OtherConstruction has a dynamic definition, depending on other classes. True, but it is stable in the context of one version of CityGML.
+- (Gerhard:) The name of the class OtherConstruction is not ideal. But we have no alternative suggestions. 
 
+### Construction parts discussion
+
+### Codelists
+Those present agreed to discuss with the SWG at the Barcelona meeting three questions related to codelists that frequently came up in our discussions: 
+- Question 1: normative or informative?
+- Question 2: hierarchic or flat?
+- Question 3: Extensible & if yes how? Only at leafs or also at higher branches?
+All these questions have potential impact on the work on the 3.0 version. 
 
 === under construction === 
 
