@@ -1,12 +1,12 @@
 Minutes of telecon 17 december 2014
 
 Agenda: 
-1.	Main agenda point is report from the CityGML SWG (@Dimitri provided you are available for the call?). 
-2.	Once we know what they thought of our proposals we know our next steps with regards to:
-  a.	Codelists 
-  b.	Definitions
-  c.	UML model
-3.	Plan next telecon
+- Main agenda point is report from the CityGML SWG (@Dimitri provided you are available for the call?). 
+- Once we know what they thought of our proposals we know our next steps with regards to:
+  - Codelists 
+  - Definitions
+  - UML model
+- Plan next telecon
 
 Present: 
 - Linda
