@@ -4,9 +4,9 @@ Agenda:
 1. Welcome & agenda
 2. Preparation for Tokyo meeting
 3. Ongoing work
-* Codelists 
-* Definitions
-* UML model
+  * Codelists 
+  * Definitions
+  * UML model
 4. Plan next telecon
 
 Present: 
