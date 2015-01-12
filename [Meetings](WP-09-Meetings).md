@@ -2,7 +2,7 @@ On this page, materials (minutes, presentations, ...) of the WP 09 meetings are 
 
 * 1st meeting, 15-16 October 2014, Bonn
   - Description and agenda are [here](WP 09 workshop15 16oct)
-  - [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Minutes.docx) [wp09-meetings-1st]
+  - [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Minutes.docx) [wp09-meetings-1st](wp09-meetings-1st)
   - [Introduction + Other constructions proposal (Linda van den Brink)](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/van%20den%20Brink.pptx)
   - [Proposal by Dimitri Sarafinof](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Sarafinof.ppt)
   - [Proposal by Joachim Benner](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/1st/Benner.pptx)
