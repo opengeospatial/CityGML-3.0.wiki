@@ -19,36 +19,33 @@ Before starting with the discussion on construction parts, the UML model as show
 
 ### Construction parts discussion
 
+Heinrich presented a proposal and motivation for modeling construction parts and construction utilities. This could be done analog to the modeling of building parts and -installations in CityGML 2.0. 
+
+A possible motivation for modeling construction parts and -installations comes from legislation. Construction parts are relevant, and mentioned, in German legislation. Installation parts are mentioned in European environmental legislation. Legislation processes are a CityGML use case. 
+
+‘part’= structural part of the whole construction
+‘installation’= not structural, but technical part of construction (like building installation). 
+
+Joachim and Gerhard raised an argument against modeling construction parts:
+OtherConstruction is a generic thing, making it difficult to define its parts. It would have to be defined for each variety of OtherConstruction. 
+
+The conclusion of those present after discussion is: construction parts & installations will NOT be modeled in our proposal for the OtherConstruction module, but postponed to a future version of CityGML, in which more specific construction classes would be added. I.e. there would be no class OtherConstructionPart in future, but there could be a WindmillPart. 
+
 ### Codelists
 Those present agreed to discuss with the SWG at the Barcelona meeting three questions related to codelists that frequently came up in our discussions: 
-- Question 1: normative or informative?
-- Question 2: hierarchic or flat?
-- Question 3: Extensible & if yes how? Only at leafs or also at higher branches?
-All these questions have potential impact on the work on the 3.0 version. 
+- Question 1: Should CityGML 3.0 have normative or informative codelists?
+- Question 2: Should CityGML 3.0 have hierarchic or flat codelists?
+- Question 3: Should CityGML 3.0 codelists be extensible & if yes how? Only at the leafs or also at higher branches?
 
-=== under construction === 
+All these questions have potential impact on the work on the 3.0 version. The consequences of choosing to have normative and/or hierarchic and/or extensible codelists should be discussed with the SWG. There would at least need to be a codelists working package and CityGML 2.0 codelists that up till now were not under revision, would possibly have to be revised. 
 
-Construction parts discussion. 
-Analog to building part modeling. 
-Motivation from legislation. Parts are relevant, and mentioned, in german legislation. Installation parts are mentioned in european environmental legislation. Legislation processes are a citygml use case. 
-‘part’= part of the whole construction
-‘installation’= not structural, but technical part of construction. 
-Argument con, Joachim, Gerhard:
-OtherConstruction is a generic thing, making it difficult to define its parts. It would have to be defined for each variety of OtherConstruction. We need to be precise. 
-Conclusion: parts & installations NOT in this version but postponed to later version, when more specific construction classes would be added. I.e. there would be no class OtherConstructionPart in future, but there could be a WindmillPart. 
-Back to UML model. According to Heinrich the minutes say the SWG said it should be simplified somewhat. But he interpreted this wrong. 
-Cityfurniture in OtherConstructions module, is that ok? Yes no objections. 
-Gerhard points out OtherCOnstruction
-Has a dynamic definition, depending on other classes. This is true but also for eg. Genericcityobject. It is stable in the context of one version of citygml. 
-Does not like the name. But has no alternative. 
-Codelists
-The CityGML 2.0 codelists are based on ALKIS. 
-Proposed to have a codelist discussion in Barcelona. The others agreed. Descibe the consequences (impact on codelists of all parts of the standard – need for a codelists workpackage oid)
-Question 1: normative or informative?
-Question 2: hierarchic or flat?
-Question 3: Extensible & if yes how? Only at leafs or also at higher branches?
-Before knowing the answer to these questions we can already work on the contents of the OtherConstruction codelists (at least the most detailed level). 
-Next telecon
-2 february 10 – 11 AM
-OR if Dimitri can’t, 4 february 10-11 AM. Action confirm date with him.
-Gerhard, Heinrich, Joachim to provide English translation from relevant ALKIS feature types. Next meeting discuss this, compare to what we have. 
+Before knowing the answer to these questions, i.e. between now and the Barcelona meeting, we can already work on the contents of the OtherConstruction codelists (at least the most detailed level). 
+
+**Action **Gerhard, Heinrich, Joachim: to provide English translation of relevant ALKIS feature types. At the next telecon we will discuss this, and compare the ALKIS terms to the draft codelists we have (that were based on IMGeo). 
+
+=== Next telecon
+First option: monday 2 February 10 – 11 AM CET
+Second option: wednesday 4 february 10-11 AM CET. 
+
+**Action **Linda: confirm date with Dimitri.
+
