@@ -19,7 +19,7 @@ Before starting with the discussion on construction parts, the UML model as show
 
 ### Construction parts discussion
 
-Heinrich presented a proposal and motivation for modeling construction parts and construction utilities. This could be done analog to the modeling of building parts and -installations in CityGML 2.0. 
+Heinrich presented a [proposal](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2009%20Resources/Meetings/4th/WP09-discuss-semantic-construction-parts%20.pdf) and motivation for modeling construction parts and construction utilities. This could be done analog to the modeling of building parts and -installations in CityGML 2.0. 
 
 A possible motivation for modeling construction parts and -installations comes from legislation. Construction parts are relevant, and mentioned, in German legislation. Installation parts are mentioned in European environmental legislation. Legislation processes are a CityGML use case. 
 
