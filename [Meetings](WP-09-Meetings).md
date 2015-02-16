@@ -17,4 +17,5 @@ On this page, materials (minutes, presentations, ...) of the WP 09 meetings are 
 * 4th meeting, 12 January 2015, 10:00 - 11:00, Telecon.
   - [Minutes](wp09-meetings-4th)
 
-* 5th meeting, 2 (or 4, TBD) February 2015, 10:00 - 11:00, Telecon.
+* 5th meeting, 11 February 2015, 10:00 - 11:00, Telecon.
+  - [Minutes](wp09-meetings-5th)
