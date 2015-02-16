@@ -34,6 +34,8 @@ Our arguments concerning hierarchy:
 Fourth question: 
 For the encoding, use gml:codeType or gml:referenceType (i.e. gml 3.2 vs gml 3.3)?
 
+Other than the questions on codelists, this work package is mostly finished. 
+
 Actions: 
 * Linda - Ask for a slot in CityGML SWG to discuss codelist questions.
 * Linda - Make presentation for SWG about codelists (I will try to send this beforehand and receive comments from WP9 members).
