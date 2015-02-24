@@ -26,3 +26,9 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
     * [Versioning in AAA/INSPIRE](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/Versioning_AAA_INSPIRE.pdf)
     * [Versioning in ESRI ArcSDE Geodatabases](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/2014_12_16_Versioning%20in%20ESRI_Kanishk.pdf)
     * [Versioning in Oracle Workspace Manager](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/5th/2014_12_16_OracleWprkspaceManager_Kanishk.pdf)
+
+* 6th Meeting, 20th of January, 2015 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/6th/Minutes_CityGML3_WP6_Telco_2015_01.pdf)
+
+* 7th Meeting, 10th of February, 2015 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/7th/Minutes_CityGML3_WP6_Telco_2015_02.pdf)
