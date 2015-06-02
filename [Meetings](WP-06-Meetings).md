@@ -37,3 +37,12 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
     * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/8th/Minutes_CityGML3_WP6_Telco_2015_03.pdf)
     * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/8th/CityGML3_WP6_Dynamic_Data_Schema.pdf)
     * [Presentation Steve](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/8th/WP-06%20WaterML_TimeSeries.pdf)
+
+* 9th Meeting, 20th of April, 2015 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/9th/Minutes_CityGML3_WP6_Telco_2015_04.pdf)
+    * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/9th/CityGML3_WP6_Dynamic_Data_Schema_ppt2.pdf)
+    * [Presentation Tatjana](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/9th/ISO%2019141%20Moving%20Features.pdf)
+
+* 10th Meeting, 21st of May, 2015 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/10th/Minutes_CityGML3_WP6_Telco_2015_05.pdf)
+    * [Presentation Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/10th/CityGML3_WP6_Dynamic_Data_Schema_ppt3.pdf)
