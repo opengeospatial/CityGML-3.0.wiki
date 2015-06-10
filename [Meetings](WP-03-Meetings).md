@@ -47,5 +47,6 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
 * 10th Meeting, 10th of June, 2015, 4 p.m. (Web Conference)
     * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/10th/Groeger_WP03_2015_06_10.ppt)
     * [WP 03 Report at Boulder CityGML SWG meeting, June 3rd, 2015](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/10th/WP03Report_Boulder_2015_06_03.ppt)
+    * [Proposal for official profiles](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/10th/OfficialLoDProfiles_2015_05_18.doc)
 
 
