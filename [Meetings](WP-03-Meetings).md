@@ -34,3 +34,18 @@ On this page, materials (minutes, presentations, ...) of the WP 03 meetings are 
     * [Presentation by Jee-In Kim](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/6th/IF_LOD_KIM_2014_1128.pdf)   
   * [Recording of the meeting](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/6th/WP03Meeting20141128.7z)
 
+* 7th Meeting, 20th of January, 2015, 2 p.m. (Web Conference)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/7th/Groeger_WP09_2015_01_20.ppt)
+
+* 8th Meeting, 27th of March, 2015, 2 p.m. (Web Conference)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/8th/Groeger_WP09_20150327.ppt)
+    * [Recording of the meeting](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/8th/2015-03-27 13.58 7th CityGML WP 03 Meeting.wmv)
+
+* 9th Meeting, 21st of April, 2015, 2 p.m. (Web Conference)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/9th/Groeger_WP09_20150421.ppt)
+
+* 10th Meeting, 10th of June, 2015, 4 p.m. (Web Conference)
+    * [Introduction](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/10th/Groeger_WP03_2015_06_10.ppt)
+    * [WP 03 Report at Boulder CityGML SWG meeting, June 3rd, 2015](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2003%20Resources/Meetings/10th/WP03Report_Boulder_2015_06_03.ppt)
+
+
