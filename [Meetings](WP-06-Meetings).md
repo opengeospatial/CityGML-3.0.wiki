@@ -49,3 +49,8 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
 
 * 11th Meeting, 15th of June, 2015 (Web Conference)
     * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/11th/Minutes_CityGML3_WP6_Telco_2015_06.pdf)
+
+* 12th Meeting, 9th of July, 2015 (Web Conference)
+    * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/12th/Minutes_CityGML3_WP6_Telco_2015_07.pdf)
+    * [Presentation1 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/12th/CityGML3_WP6_Patterns_Modified.pdf)
+    * [Presentation2 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/12th/DynamicDataSchema_Summary.pdf)
