@@ -59,3 +59,15 @@ On this page, materials (minutes, presentations, ...) of the WP 06 meetings are 
     * [Minutes](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/13th/Minutes_CityGML3_WP6_Telco_2015_09.pdf)
     * [Presentation1 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/13th/CityGML3_WP6_Dynamizers.pdf)
     * [Presentation2 Jérémy](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/13th/presentation_2015-09-01.pdf)
+
+* 14th Meeting, 5th of October, 2015 (Web Conference)
+    * [Presentation1 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/14th/20151005_SWE_Kanishk.pdf)
+    * [Presentation2 Jérémy](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/14th/presentation_2015-10-05.pdf)
+
+* 15th Meeting, 15th of February, 2016 (Web Conference)
+    * [Presentation1 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/15th/CityGML3_WP6_DynamizerADE_v1.pdf)
+    * [Presentation2 Jérémy](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/15th/TemporalADE_2016-02-15.pdf)
+
+* 16th Meeting, 26th of April, 2016 (Web Conference)
+    * [Presentation1 Kanishk](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/16th/CityGML3_WP6_Dynamizers.pdf)
+    * [Presentation2 John](https://github.com/opengeospatial/CityGML-3.0/blob/master/WP%2006%20Resources/Meetings/16th/WP06-DocumentADE-2016-04-26.pdf)
