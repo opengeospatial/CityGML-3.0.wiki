@@ -16,7 +16,7 @@ The WP Leader is responsible for
 * Ulrich Gruber| Ulrich.Gruber(at)Kreis-Recklinghausen.de| Kreis Recklinghausen / SIG 3D with role: **Contributor** 
 * Thomas H. Kolbe | thomas.kolbe(at)tum.de | TUM / SIG 3D with role: **Contributor** 
 * Roy Rathbun | roy.a.rathbun(at)nga.mil | National Geospatial-Intelligence Agency with role: **Observer**
-* Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Contributor**
+* Volker Kraut | gis(at)geodatenmanufaktur.de | geodatenmanufaktur with role: **Contributor**
 * Linda van den Brink | l.vandenbrink(at)geonovum.nl | Geonovum with role: **Reviewer**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
 
