@@ -13,8 +13,7 @@ The WP Leader is responsible for
 * Debbie Wilson | debbie.wilson(at)ordnancesurvey.co.uk | OSGB One with role: **Contributor**  
 * Firstname Lastname | email@anotherdomain.tld | TU Delft with role: **Contributor**  
 * Jiyeong Lee | jlee@uos.ac.kr | University of Seoul with role: **Contributor**
-* Firstname Lastname | email(at)somedomain.tld | <organisation> with role: **Reviewer** [use (at) rather than @ to make it harder for web crawlers to harvest your email address]  
-* Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
+* Firstname Lastname | email(at)somedomain.tld | <organisation> with role: **Reviewer** [use (at) rather than @ to make it harder for web crawlers to harvest your email address] 
 
 
 
