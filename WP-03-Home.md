@@ -16,7 +16,7 @@ May relate to IndoorGML. Need to take care not to damage success of existing LoD
 * Claus Nagel | cnagel(at)virtualcitysystems.de | virtualcitySYSTEMS / SIG 3D with role: **Contributor**
 * Carsten Roensdorf | carsten.roensdorf(at)ordnancesurvey.co.uk | OSGB with role: **Contributor**
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
-* Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Contributor** 
+* Volker Kraut | gis(at)geodatenmanufaktur.de | geodatenmanufaktur with role: **Contributor** 
 * Karl-Heinz Häfele| Karl-Heinz.Haefele@KIT.edu| KIT / SIG 3D with role: **Reviewer**
 * Marc-O. Löwner | m-o.loewner(at)tu-bs.de | TUBS / SIG 3D with role: **Contributor**
 * Ben Drinkwater | b.drinkwater(at)helyx.co.uk | Helyx SIS with role: **Contributor**
