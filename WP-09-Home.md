@@ -17,7 +17,7 @@ It is expected that the existing Change Request and proposal would be the basis 
 * Joachim Benner | joachim.benner(at)kit.edu | KIT / SIG 3D with role: **Contributor**  
 * Debbie Wilson | debbie.wilson@ordnancesurvey.co.uk | OSGB with role: **Contributor**  
 * Heinrich Geerling | heinrich (at) geerling.de | Architectural Office Geerling: **Contributor** 
-* Volker Kraut | vkraut(at)moss.de | M.O.S.S. with role: **Observer**
+* Volker Kraut | gis(at)geodatenmanufaktur.de | geodatenmanufaktur with role: **Observer**
 
 ## Meetings
 [WP9 Meetings]([Meetings](WP 09 Meetings))
