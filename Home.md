@@ -24,4 +24,4 @@ By the end of 2017, the results of the individual WPs were integrated into a con
 - The topic of WP 10 is currently taken care of by a dedicated Utility Network ADE working group and will not become part of CityGML 3.0.
 - WP 01 and WP 02 are currently working on the finalisation of the conceptual model and the specification document.
 
-As the old wiki pages of the individual WPs are no longer of relevance, they were archived and can now be accessed via this ZIP file.
+As the old wiki pages of the individual WPs are no longer of relevance, they were archived and can now be accessed via [this ZIP file](files/CityGML-3.0.wiki_archive_2018_04_24.zip "wiki archive").
